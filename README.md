@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://tomefy.page"><strong>tomefy.page</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/tomefy-ny-soa-andry-tsiresy-9a111a322/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="mailto:tomefyandrytsiresy@gmail.com">Email</a> &nbsp; · &nbsp;
-  <a href="https://x.com/Tomefy5">X</a>
+  <a href="https://tomefy.page" title="tomefy.page"><img src="images/contact-site.svg" width="38" height="38" alt="tomefy.page"></a> &nbsp;
+  <a href="https://www.linkedin.com/in/tomefy-ny-soa-andry-tsiresy-9a111a322/" title="LinkedIn"><img src="images/contact-linkedin.svg" width="38" height="38" alt="LinkedIn"></a> &nbsp;
+  <a href="https://x.com/Tomefy5" title="X"><img src="images/contact-x.svg" width="38" height="38" alt="X"></a> &nbsp;
+  <a href="mailto:tomefy@sainalabs.com" title="tomefy@sainalabs.com"><img src="images/contact-mail.svg" width="38" height="38" alt="tomefy@sainalabs.com"></a>
 </p>
 
 ### What I build
@@ -31,8 +31,10 @@ I watch for the spreadsheet someone keeps open beside an app, the details they c
 
 I start small and look for a difference people can feel. Did a step disappear? Did they catch a mistake earlier? Would they use it again tomorrow?
 
-### Toolbox
+### GitHub activity
 
-**Applications** &nbsp; `TypeScript` `React` `Node.js`  
-**AI &amp; data** &nbsp; `Python` `LangGraph` `PostgreSQL`  
-**Systems &amp; delivery** &nbsp; `Rust` `Docker` `GitHub Actions`
+<a href="https://github.com/Tomefy5?tab=overview#js-contribution-activity">
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tomefy5&amp;bg_color=0d3028&amp;color=fff5e3&amp;line=97c8a8&amp;point=edc57d&amp;area=true&amp;area_color=53836e&amp;hide_border=true&amp;hide_title=true&amp;radius=16" width="100%" alt="View Tomefy’s recent contributions on GitHub">
+</a>
+
+<p align="center"><samp>Daily contributions · Last 31 days</samp> &nbsp; · &nbsp; <a href="https://github.com/Tomefy5?tab=overview#js-contribution-activity">View activity ↗</a></p>
